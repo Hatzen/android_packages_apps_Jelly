@@ -106,7 +106,7 @@ internal class WebClient(
         if (request.isForMainFrame) {
             val webViewExt = view as WebViewExt
             val url = request.url.toString()
-            if (url.startsWith(UrlUtils.VAULTOS_KIWIX_ACTION_URL)) {
+            if (url.startsWith(UrlUtils.VAU7OS_KIWIX_ACTION_URL)) {
                 launchKiwixApp(view)
                 return true
             }

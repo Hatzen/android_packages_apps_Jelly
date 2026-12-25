@@ -6,7 +6,7 @@
 <resources>
 
     <string-array name="pref_search_engine_entries" translatable="false">
-        <item>VaultOs Localhost (Kiwix 8080)</item>
+        <item>VAU7OS Localhost (Kiwix 8080)</item>
         <item>Baidu</item>
         <item>Bing</item>
         <item>Brave</item>

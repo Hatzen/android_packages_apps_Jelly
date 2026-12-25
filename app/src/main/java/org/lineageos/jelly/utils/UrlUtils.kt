@@ -15,8 +15,8 @@ import java.util.regex.Pattern
 
 object UrlUtils {
     const val DEFAULT_KIWIX_LOCALHOST_URL = "http://127.0.0.1:8080/"
-    const val VAULTOS_FALLBACK_URL = "file:///android_asset/vaultos_localhost.html"
-    const val VAULTOS_KIWIX_ACTION_URL = "vaultos://kiwix"
+    const val VAU7OS_FALLBACK_URL = "file:///android_asset/vau7os_localhost.html"
+    const val VAU7OS_KIWIX_ACTION_URL = "vau7os://kiwix"
     const val KIWIX_PACKAGE_NAME = "org.kiwix.kiwixmobile.standalone"
 
     private val LOCALHOST_BARE_PATTERN: Pattern = Pattern.compile(
@@ -67,7 +67,7 @@ object UrlUtils {
     }
 
     fun isFallbackPage(url: String?): Boolean =
-        url?.startsWith(VAULTOS_FALLBACK_URL) == true
+        url?.startsWith(VAU7OS_FALLBACK_URL) == true
 
     fun extractDisplayUrl(url: String?): String? {
         if (!isFallbackPage(url)) {
@@ -83,7 +83,7 @@ object UrlUtils {
             return true
         }
         val lower = trimmed.lowercase(Locale.ROOT)
-        if (lower.startsWith(VAULTOS_FALLBACK_URL) ||
+        if (lower.startsWith(VAU7OS_FALLBACK_URL) ||
             lower.startsWith("file:///android_asset/") ||
             lower == "about:blank" ||
             lower.startsWith("data:") ||
@@ -106,7 +106,7 @@ object UrlUtils {
         target: String?,
         reason: String? = null
     ): String {
-        val builder = Uri.parse(VAULTOS_FALLBACK_URL).buildUpon()
+        val builder = Uri.parse(VAU7OS_FALLBACK_URL).buildUpon()
             .appendQueryParameter("mode", mode)
             .appendQueryParameter("target", target.orEmpty())
         if (!reason.isNullOrBlank()) {

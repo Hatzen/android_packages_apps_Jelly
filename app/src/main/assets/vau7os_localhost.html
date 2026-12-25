@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>VaultOs Localhost Browser</title>
+  <title>VAU7OS Localhost Browser</title>
   <style>
     :root {
       color-scheme: dark;
@@ -179,19 +179,19 @@
           </svg>
         </div>
         <div>
-          <span class="badge" id="modeBadge">VAULTOS LOCAL BROWSER</span>
+          <span class="badge" id="modeBadge">VAU7OS LOCAL BROWSER</span>
           <h1 id="headline">Only localhost pages can be loaded</h1>
         </div>
       </div>
 
       <p id="summary">
-        This browser operates inside VaultOs's air-gapped security profile. Only local loopback addresses on this device (<code>127.0.0.1</code>, <code>localhost</code>, <code>[::1]</code>) can be opened here — external internet pages are intentionally blocked.
+        This browser operates inside VAU7OS's air-gapped security profile. Only local loopback addresses on this device (<code>127.0.0.1</code>, <code>localhost</code>, <code>[::1]</code>) can be opened here — external internet pages are intentionally blocked.
       </p>
 
       <div class="target-box" id="targetBox">http://127.0.0.1:8080/</div>
 
       <div class="actions">
-        <a class="btn btn-primary" href="vaultos://kiwix">Open Offline Wiki (Kiwix)</a>
+        <a class="btn btn-primary" href="vau7os://kiwix">Open Offline Wiki (Kiwix)</a>
         <a class="btn btn-secondary" id="retryBtn" href="http://127.0.0.1:8080/">Retry Localhost (:8080)</a>
       </div>
     </section>
@@ -213,7 +213,7 @@
       </div>
     </section>
 
-    <div class="footer-note">VaultOs &bull; powered by Bastegra</div>
+    <div class="footer-note">VAU7OS &bull; powered by Bastegra</div>
   </main>
 
   <script>
@@ -234,14 +234,14 @@
           badge.textContent = "AIR-GAP PROTECTION \u2022 EXPECTED BEHAVIOR";
           headline.textContent = "Only localhost pages can be loaded";
           summary.innerHTML =
-            "The requested external address was prevented from loading because VaultOs runs this browser strictly in <strong>localhost-only mode</strong>. Only loopback services hosted on this phone (<code>127.0.0.1</code>, <code>localhost</code>, <code>[::1]</code>) are allowed.";
+            "The requested external address was prevented from loading because VAU7OS runs this browser strictly in <strong>localhost-only mode</strong>. Only loopback services hosted on this phone (<code>127.0.0.1</code>, <code>localhost</code>, <code>[::1]</code>) are allowed.";
           retryBtn.href = "http://127.0.0.1:8080/";
           retryBtn.textContent = "Go to Localhost (:8080)";
         } else {
           badge.textContent = "LOCALHOST STARTPAGE \u2022 NO ACTIVE SERVER";
           headline.textContent = "Local server not listening yet";
           summary.innerHTML =
-            "VaultOs tried opening the local loopback address above, and <strong>only localhost pages can be loaded</strong> in this browser. No local web server is currently listening on that port &mdash; open the standalone <strong>Kiwix</strong> app for offline Wikipedia, or start a local loopback server and retry.";
+            "VAU7OS tried opening the local loopback address above, and <strong>only localhost pages can be loaded</strong> in this browser. No local web server is currently listening on that port &mdash; open the standalone <strong>Kiwix</strong> app for offline Wikipedia, or start a local loopback server and retry.";
           retryBtn.href = target;
           retryBtn.textContent = "Retry Localhost";
         }
